@@ -8,7 +8,12 @@ const PORT = process.env.PORT || 8005
 const dbConnect = require('./config/database')
 dbConnect()
 
-app.use(cors())
+app.use(cors({
+  origin: "*",
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  allowedHeaders: ["Content-Type"]
+}));
+
 app.use(express.json())
 
 const todoRouter = require('./routes/todos')
