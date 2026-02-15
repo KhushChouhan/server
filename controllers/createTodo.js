@@ -10,6 +10,10 @@ const createTodo = async (req, res) => {
       data: response,
       message: 'Entry Created Successfully',
     })
+
+console.log( "title : " , title);
+console.log( "description : " , description);
+
   } catch (err) {
     console.error(err)
 
