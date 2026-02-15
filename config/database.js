@@ -12,6 +12,8 @@ const dbConnect = () => {
       console.log('Database connected successfully')
     })
     .catch((err) => {
+      console.log("ENV CHECK:", process.env.MONGO_URI);
+
       console.log('Database connection failed:')
       console.error(err.message)
       process.exit(1)
